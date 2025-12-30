@@ -1,0 +1,48 @@
+body{
+    font-family:sans-serif;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+body, html{
+    height:100%;
+    margin:0;
+}
+
+.certificate-container{
+    position:relative;
+    width:800px;
+    height:600px;
+    background-image: url('images/certificate_template.png');
+    background-size:cover;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content{
+    text-align:center;
+    color:#333;
+}
+
+body.dark-mode{
+    background-color:black;
+    color:white;
+}
+
+body.dark-mode h2{
+    color:gray;
+}
+
+body.dark-mode .certificate-container{
+    background-color:gray;
+}
+
+body.dark-mode button{
+    background-color:white;
+    color:black;
+}

@@ -1,0 +1,76 @@
+body{
+    font-family:sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.video-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px;
+    margin:10px;
+    box-shadow: black 0px 0px 10px;
+    border-radius:5px;
+}
+
+.video-player{
+    border:none;
+    border-radius:5px;
+    box-shadow: black 0px 0px 10px;
+}
+
+
+
+button{
+    border:none;
+    outline:none;
+    padding:5px;
+    border-radius:5px;
+    background-color: rgb(226, 102, 80);
+    color:white;
+}
+
+
+.error-message{
+    border-radius:5px;
+    box-shadow: black 0px 0px 10px;
+    padding:10px;
+    margin:10px;
+    background-color: #ff1b2e;
+    color:white;
+}
+
+.video-tags{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    overflow-x: hidden;
+}
+
+.videotag{
+    border:1px solid blue;
+    border-radius:5px;
+    padding:5px;
+}
+
+body.dark-mode{
+    background-color:black;
+    color:white;
+}
+
+body.dark-mode .video-container{
+    background-color:gray;
+}
+
+body.dark-mode .videotag{
+    border:1px solid gray;
+    color:gray;
+}
+
+body.dark-mode button{
+    background-color:white;
+    color:black;
+}

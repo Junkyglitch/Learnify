@@ -1,0 +1,169 @@
+body{
+    font-family:sans-serif;
+    display:flex;
+    flex-direction:column;
+
+}
+
+.header-info{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+}
+
+.profile-settings-image{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.logout-button{
+    border:none;
+    outline:none;
+    padding:5px;
+    border-radius:5px;
+    background-color: rgb(9, 113, 145);
+    color:white;
+}
+
+.logout-button:hover{
+    background-color:#c91e1e;
+    cursor:pointer;
+}
+
+.suggestion-categories{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+.category-item{
+    border:1px solid #4c858d;
+    border-radius:5px;
+    padding:5px;
+    margin:5px;
+}
+
+.videos-container{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    overflow-x: auto;
+    white-space:nowrap;
+}
+
+.video-item{
+    margin:5px;
+    padding:5px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    border-radius:5px;
+}
+
+.video-thumbnail{
+    width:200px;
+    height:150px;
+    border-radius:5px;
+    box-shadow: black 2px 2px 5px;
+}
+
+.video-item h4{
+    margin-left:10px;
+}
+
+
+.container-info{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+.view-all-btn{
+    outline:none;
+    border:1px solid blue;
+    border-radius:5px;
+    padding:5px;
+}
+
+
+
+.enroll-btn{
+    border-radius:5px;
+    padding:3px;
+    background-color: rgb(94, 255, 0);
+    color:white;
+    box-shadow: black 0px 0px 5px;
+}
+
+#theme-btn{
+    border:1px solid black;
+    border-radius:5px;
+    padding:5px;
+    outline:none;
+}
+
+nav{
+    border-top:1px solid black;
+    position:fixed;
+    bottom:0;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+.nav-image{
+    width:50px;
+    height:50px;
+    border-radius:50%
+}
+
+a{
+    outline:none;
+}
+
+.header-info-left{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+.streak{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+}
+
+.streak-image{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+body.dark-mode{
+    background-color: black;
+}
+
+body.dark-mode h1{
+    color:gray;
+}
+
+body.dark-mode p{
+    color:white;
+}
+
+body.dark-mode .video-item{
+    background-color:gray;
+}
+
+body.dark-mode nav{
+    background-color:gray;
+    border-top:1px solid white;
+}
+
+
+

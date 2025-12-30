@@ -1,0 +1,59 @@
+body{
+    font-family:sans-serif;
+}
+
+.back-btn{
+    border-radius:5px;
+    padding:5px;
+    outline:none;
+    border:1px solid blue;
+}
+
+.videos-container{
+    display:grid;
+    grid-row: auto;
+    grid-column:auto;
+    row-gap:5px;
+    column-gap:5px;
+}
+
+.video-item{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    border-radius:5px;
+    padding:5px;
+    box-shadow: inset;
+}
+
+.video-thumbnail{
+    width:200px;
+    height:200px;
+    border-radius:5px;
+}
+
+body.dark-mode{
+    background-color:black;
+    color:white;
+}
+
+body.dark-mode h1{
+    color:gray;
+}
+
+body.dark-mode h2{
+    color:gray;
+}
+
+body.dark-mode button{
+    background-color:white;
+    color:black;
+}
+
+body.dark-mode p{
+    color:white;
+}
+
+body.dark-mode .video-item{
+    background-color:gray;
+}

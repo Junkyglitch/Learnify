@@ -1,0 +1,124 @@
+html, body{
+    height:100%;
+    margin:0;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    background-image: url(images/pexels-ip-creative-495856013-16059552.jpg);
+    justify-content:center;
+    align-items:center;
+    font-family:sans-serif;
+
+}
+
+.login-container{
+    border-radius:5px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+    background-color:#ffffff;
+    width:300px;
+    height:300px;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container form{
+    display:flex;
+    flex-direction:column;
+    width:75%;
+    height:75%;
+    justify-content:space-around;
+    align-items:center;
+    border-radius:5px;
+    border:1px solid #000000;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    padding:5px;
+    width:75%;
+    border-radius:5px;
+    border:1px solid #000000;
+}
+
+input{
+    border:none;
+    outline:none;
+    width:70%;
+}
+
+#submit-btn{
+    border:none;
+    outline:none;
+    padding:3px;
+    border-radius:5px;
+    background-color: rgb(9, 113, 145);
+}
+
+#submit-btn:hover{
+    background-color:#c91e1e;
+    cursor:pointer;
+}
+
+#register-btn{
+    border:none;
+    outline:none;
+    padding:3px;
+    border-radius:5px;
+    background-color: rgb(9, 113, 145);
+}
+
+#register-btn:hover{
+    background-color:#c91e1e;
+    cursor:pointer;
+}
+
+.error-messages{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+    border-radius:5px;
+    border:1px dashed red;
+
+}
+
+.error-messages p{
+    background-color: #be3b3b;
+    padding:5px;
+    color:white;
+    border-radius:5px;
+
+}
+
+
+body.dark-mode{
+    background-color:black;
+    color:white;
+}
+
+body.dark-mode .login-container{
+    background-color:gray;
+}
+
+body.dark-mode form{
+    border:1px solid white;
+}
+
+body.dark-mode .form-group{
+    border:1px solid white;
+}
+
+body.dark-mode button{
+    background-color:white;
+    color:black;
+}
+
+
+
